@@ -2,7 +2,7 @@ import { Copy, Languages, LoaderCircle, Github } from 'lucide-react'
 import React, { useState } from 'react'
 import { toast, ToastContainer } from 'react-toastify'
 import axios from "axios"
-const API_KEY = "AIzaSyA7pxfEwX1sIAmDr1QKAeQ2hjOBApY0rNI"
+const API_KEY = "Enter you api key"
 
 const App = () => {
   const [form, setForm] = useState({
